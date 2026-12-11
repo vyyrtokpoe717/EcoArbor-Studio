@@ -1,0 +1,459 @@
+2026-12-07T14:58:21.676Z	Initializing build environment...
+2026-12-07T14:58:32.842Z	Success: Finished initializing build environment
+2026-12-07T14:58:34.001Z	Cloning repository...
+2026-12-07T14:58:35.097Z	Restoring from dependencies cache
+2026-12-07T14:58:35.099Z	Restoring from build output cache
+2026-12-07T14:58:35.102Z	Detected the following tools from environment: bun@1.4.4, nodejs@24.22.1
+2026-12-07T14:58:35.405Z	Installing project dependencies: bun install --frozen-lockfile
+2026-12-07T14:58:35.551Z	bun install v1.4.4 (38afee6c8)
+2026-12-07T14:58:44.260Z	
+2026-12-07T14:58:44.260Z	+ @tailwindcss/postcss@4.1.11
+2026-12-07T14:58:44.261Z	+ @tailwindcss/typography@0.5.20
+2026-12-07T14:58:44.261Z	+ @types/leaflet@1.9.22
+2026-12-07T14:58:44.261Z	+ @types/node@20.19.43
+2026-12-07T14:58:44.262Z	+ @types/react@19.2.17
+2026-12-07T14:58:44.262Z	+ @types/react-dom@19.2.3
+2026-12-07T14:58:44.262Z	+ eslint@9.39.1
+2026-12-07T14:58:44.262Z	+ eslint-config-next@16.0.8
+2026-12-07T14:58:44.262Z	+ firebase-tools@15.24.0
+2026-12-07T14:58:44.263Z	+ tailwindcss@4.1.11
+2026-12-07T14:58:44.263Z	+ tw-animate-css@1.4.0
+2026-12-07T14:58:44.263Z	+ typescript@5.9.3
+2026-12-07T14:58:44.263Z	+ @google/genai@2.12.0
+2026-12-07T14:58:44.263Z	+ @hookform/resolvers@5.4.0
+2026-12-07T14:58:44.263Z	+ autoprefixer@10.5.4
+2026-12-07T14:58:44.263Z	+ class-variance-authority@0.7.1
+2026-12-07T14:58:44.263Z	+ clsx@2.1.1
+2026-12-07T14:58:44.263Z	+ jspdf@4.2.1
+2026-12-07T14:58:44.263Z	+ leaflet@1.9.4
+2026-12-07T14:58:44.264Z	+ lucide-react@0.553.0
+2026-12-07T14:58:44.264Z	+ motion@12.42.2
+2026-12-07T14:58:44.264Z	+ next@15.5.20
+2026-12-07T14:58:44.264Z	+ postcss@8.5.19
+2026-12-07T14:58:44.264Z	+ qrcode.react@4.2.0
+2026-12-07T14:58:44.264Z	+ react@19.2.7
+2026-12-07T14:58:44.264Z	+ react-dom@19.2.7
+2026-12-07T14:58:44.264Z	+ recharts@3.9.2
+2026-12-07T14:58:44.265Z	+ tailwind-merge@3.6.0
+2026-12-07T14:58:44.265Z	
+2026-12-07T14:58:44.265Z	964 packages installed [8.74s]
+2026-12-07T14:58:44.489Z	Executing user build command: bun run build
+2026-12-07T14:58:44.561Z	$ next build
+2026-12-07T14:58:45.372Z	⚠ No build cache found. Please configure build caching for faster rebuilds. Read more: https://nextjs.org/docs/messages/no-cache
+2026-12-07T14:58:45.537Z	Attention: Next.js now collects completely anonymous telemetry regarding usage.
+2026-12-07T14:58:45.537Z	This information is used to shape Next.js' roadmap and prioritize features.
+2026-12-07T14:58:45.537Z	You can learn more, including how to opt-out if you'd not like to participate in this anonymous program, by visiting the following URL:
+2026-12-07T14:58:45.537Z	https://nextjs.org/telemetry
+2026-12-07T14:58:45.537Z	
+2026-12-07T14:58:45.628Z	   ▲ Next.js 15.5.20
+2026-12-07T14:58:45.628Z	
+2026-12-07T14:58:45.657Z	   Creating an optimized production build ...
+2026-12-07T14:59:00.708Z	 ✓ Compiled successfully in 14.9s
+2026-12-07T14:59:00.709Z	   Skipping linting
+2026-12-07T14:59:00.710Z	   Checking validity of types ...
+2026-12-07T14:59:04.936Z	   Collecting page data ...
+2026-12-07T14:59:07.118Z	   Generating static pages (0/4) ...
+2026-12-07T14:59:07.932Z	   Generating static pages (1/4) 
+2026-12-07T14:59:07.932Z	   Generating static pages (2/4) 
+2026-12-07T14:59:07.933Z	   Generating static pages (3/4) 
+2026-12-07T14:59:07.933Z	 ✓ Generating static pages (4/4)
+2026-12-07T14:59:08.508Z	   Finalizing page optimization ...
+2026-12-07T14:59:08.508Z	   Collecting build traces ...
+2026-12-07T14:59:22.892Z	
+2026-12-07T14:59:22.893Z	Route (app)                                 Size  First Load JS
+2026-12-07T14:59:22.893Z	┌ ○ /                                     322 kB         424 kB
+2026-12-07T14:59:22.893Z	└ ○ /_not-found                            124 B         102 kB
+2026-12-07T14:59:22.893Z	+ First Load JS shared by all             102 kB
+2026-12-07T14:59:22.893Z	  ├ chunks/255-73e2adf5711a5257.js       45.8 kB
+2026-12-07T14:59:22.893Z	  ├ chunks/4bd1b696-1c88c00269cf164c.js  54.2 kB
+2026-12-07T14:59:22.893Z	  └ other shared chunks (total)          2.06 kB
+2026-12-07T14:59:22.893Z	
+2026-12-07T14:59:22.893Z	
+2026-12-07T14:59:22.893Z	○  (Static)  prerendered as static content
+2026-12-07T14:59:22.894Z	
+2026-12-07T14:59:23.013Z	Success: Build command completed
+2026-12-07T14:59:23.265Z	Executing user deploy command: npx wrangler deploy
+2026-12-07T14:59:24.754Z	npm warn exec The following package was not found and will be installed: wrangler@4.171.1
+2026-12-07T14:59:34.435Z	npm warn deprecated node-domexception@1.0.0: Use your platform's native DOMException instead
+2026-12-07T14:59:39.148Z	
+2026-12-07T14:59:39.148Z	 ⛅️ wrangler 4.171.1
+2026-12-07T14:59:39.148Z	────────────────────
+2026-12-07T14:59:39.216Z	
+2026-12-07T14:59:39.220Z	Detected Project Settings:
+2026-12-07T14:59:39.221Z	 - Worker Name: ecoarbor-studio
+2026-12-07T14:59:39.221Z	 - Framework: Next.js
+2026-12-07T14:59:39.221Z	 - Build Command: bun run build
+2026-12-07T14:59:39.221Z	 - Output Directory: .next
+2026-12-07T14:59:39.221Z	
+2026-12-07T14:59:39.221Z	? Do you want to modify these settings?
+2026-12-07T14:59:39.221Z	🤖 Using fallback value in non-interactive context: no
+2026-12-07T14:59:39.221Z	
+2026-12-07T14:59:39.226Z	📦 Install packages:
+2026-12-07T14:59:39.226Z	 - wrangler (devDependency)
+2026-12-07T14:59:39.226Z	
+2026-12-07T14:59:39.226Z	📝 Update package.json scripts:
+2026-12-07T14:59:39.226Z	 - "deploy": "opennextjs-cloudflare build && opennextjs-cloudflare deploy"
+2026-12-07T14:59:39.226Z	 - "preview": "opennextjs-cloudflare build && opennextjs-cloudflare preview"
+2026-12-07T14:59:39.226Z	
+2026-12-07T14:59:39.226Z	📄 Create wrangler.jsonc:
+2026-12-07T14:59:39.226Z	  {
+2026-12-07T14:59:39.226Z	    "$schema": "node_modules/wrangler/config-schema.json",
+2026-12-07T14:59:39.226Z	    "name": "ecoarbor-studio",
+2026-12-07T14:59:39.226Z	    "compatibility_date": "2026-12-03",
+2026-12-07T14:59:39.226Z	    "observability": {
+2026-12-07T14:59:39.227Z	      "enabled": true
+2026-12-07T14:59:39.227Z	    }
+2026-12-07T14:59:39.227Z	  }
+2026-12-07T14:59:39.227Z	
+2026-12-07T14:59:39.227Z	🛠️  Configuring project for Next.js with OpenNext by running `@opennextjs/cloudflare migrate`
+2026-12-07T14:59:39.227Z	
+2026-12-07T14:59:39.227Z	? Proceed with setup?
+2026-12-07T14:59:39.227Z	🤖 Using fallback value in non-interactive context: yes
+2026-12-07T14:59:41.391Z	Resolving dependencies
+2026-12-07T14:59:44.949Z	Resolved, downloaded and extracted [1115]
+2026-12-07T14:59:45.903Z	Saved lockfile
+2026-12-07T14:59:46.583Z	
+2026-12-07T14:59:46.583Z	┌───────────────────────────────┐
+2026-12-07T14:59:46.583Z	│ OpenNext — Cloudflare migrate │
+2026-12-07T14:59:46.583Z	└───────────────────────────────┘
+2026-12-07T14:59:46.583Z	
+2026-12-07T14:59:46.583Z	🚀 Setting up the OpenNext Cloudflare adapter...
+2026-12-07T14:59:46.583Z	
+2026-12-07T14:59:46.590Z	⚙️  Installing dependencies...
+2026-12-07T14:59:46.590Z	
+2026-12-07T14:59:46.594Z	bun add v1.4.4 (38afee6c8)
+2026-12-07T14:59:46.600Z	Resolving dependencies
+2026-12-07T14:59:47.039Z	Resolved, downloaded and extracted [329]
+2026-12-07T14:59:51.178Z	Saved lockfile
+2026-12-07T14:59:51.179Z	
+2026-12-07T14:59:51.180Z	+ @tailwindcss/postcss@4.1.11
+2026-12-07T14:59:51.181Z	+ @tailwindcss/typography@0.5.20
+2026-12-07T14:59:51.181Z	+ @types/leaflet@1.9.22
+2026-12-07T14:59:51.181Z	+ @types/node@20.19.43 (v26.6.11 available)
+2026-12-07T14:59:51.181Z	+ @types/react@19.2.17
+2026-12-07T14:59:51.181Z	+ @types/react-dom@19.2.3
+2026-12-07T14:59:51.181Z	+ eslint@9.39.1
+2026-12-07T14:59:51.181Z	+ eslint-config-next@16.0.8
+2026-12-07T14:59:51.181Z	+ firebase-tools@15.24.0
+2026-12-07T14:59:51.181Z	+ tailwindcss@4.1.11
+2026-12-07T14:59:51.181Z	+ tw-animate-css@1.4.0
+2026-12-07T14:59:51.181Z	+ typescript@5.9.3
+2026-12-07T14:59:51.181Z	+ wrangler@4.171.1
+2026-12-07T14:59:51.181Z	+ @google/genai@2.12.0
+2026-12-07T14:59:51.181Z	+ @hookform/resolvers@5.4.0
+2026-12-07T14:59:51.181Z	+ autoprefixer@10.5.4
+2026-12-07T14:59:51.181Z	+ class-variance-authority@0.7.1
+2026-12-07T14:59:51.181Z	+ clsx@2.1.1
+2026-12-07T14:59:51.181Z	+ jspdf@4.2.1
+2026-12-07T14:59:51.181Z	+ leaflet@1.9.4
+2026-12-07T14:59:51.181Z	+ lucide-react@0.553.0
+2026-12-07T14:59:51.181Z	+ motion@12.42.2
+2026-12-07T14:59:51.182Z	+ next@15.5.20
+2026-12-07T14:59:51.182Z	+ postcss@8.5.19
+2026-12-07T14:59:51.182Z	+ qrcode.react@4.2.0
+2026-12-07T14:59:51.182Z	+ react@19.2.7
+2026-12-07T14:59:51.182Z	+ react-dom@19.2.7
+2026-12-07T14:59:51.182Z	+ recharts@3.9.2
+2026-12-07T14:59:51.182Z	+ tailwind-merge@3.6.0
+2026-12-07T14:59:51.182Z	
+2026-12-07T14:59:51.182Z	installed @opennextjs/cloudflare@1.20.20 with binaries:
+2026-12-07T14:59:51.182Z	 - opennextjs-cloudflare
+2026-12-07T14:59:51.183Z	
+2026-12-07T14:59:51.183Z	1144 packages installed [4.58s]
+2026-12-07T14:59:51.190Z	bun add v1.4.4 (38afee6c8)
+2026-12-07T14:59:51.201Z	Resolving dependencies
+2026-12-07T14:59:51.226Z	Resolved, downloaded and extracted [1]
+2026-12-07T14:59:55.440Z	
+2026-12-07T14:59:55.440Z	+ @tailwindcss/postcss@4.1.11
+2026-12-07T14:59:55.440Z	+ @tailwindcss/typography@0.5.20
+2026-12-07T14:59:55.440Z	+ @types/leaflet@1.9.22
+2026-12-07T14:59:55.440Z	+ @types/node@20.19.43
+2026-12-07T14:59:55.440Z	+ @types/react@19.2.17
+2026-12-07T14:59:55.440Z	+ @types/react-dom@19.2.3
+2026-12-07T14:59:55.441Z	+ eslint@9.39.1
+2026-12-07T14:59:55.441Z	+ eslint-config-next@16.0.8
+2026-12-07T14:59:55.441Z	+ firebase-tools@15.24.0
+2026-12-07T14:59:55.441Z	+ tailwindcss@4.1.11
+2026-12-07T14:59:55.441Z	+ tw-animate-css@1.4.0
+2026-12-07T14:59:55.441Z	+ typescript@5.9.3
+2026-12-07T14:59:55.441Z	+ @google/genai@2.12.0
+2026-12-07T14:59:55.441Z	+ @hookform/resolvers@5.4.0
+2026-12-07T14:59:55.441Z	+ @opennextjs/cloudflare@1.20.20
+2026-12-07T14:59:55.441Z	+ autoprefixer@10.5.4
+2026-12-07T14:59:55.441Z	+ class-variance-authority@0.7.1
+2026-12-07T14:59:55.441Z	+ clsx@2.1.1
+2026-12-07T14:59:55.441Z	+ jspdf@4.2.1
+2026-12-07T14:59:55.441Z	+ leaflet@1.9.4
+2026-12-07T14:59:55.441Z	+ lucide-react@0.553.0
+2026-12-07T14:59:55.441Z	+ motion@12.42.2
+2026-12-07T14:59:55.441Z	+ next@15.5.20
+2026-12-07T14:59:55.441Z	+ postcss@8.5.19
+2026-12-07T14:59:55.441Z	+ qrcode.react@4.2.0
+2026-12-07T14:59:55.441Z	+ react@19.2.7
+2026-12-07T14:59:55.441Z	+ react-dom@19.2.7
+2026-12-07T14:59:55.441Z	+ recharts@3.9.2
+2026-12-07T14:59:55.441Z	+ tailwind-merge@3.6.0
+2026-12-07T14:59:55.441Z	
+2026-12-07T14:59:55.441Z	installed wrangler@4.171.1 with binaries:
+2026-12-07T14:59:55.441Z	 - wrangler
+2026-12-07T14:59:55.441Z	 - wrangler2
+2026-12-07T14:59:55.441Z	 - cf-wrangler
+2026-12-07T14:59:55.442Z	
+2026-12-07T14:59:55.442Z	1144 packages installed [4.25s]
+2026-12-07T14:59:55.445Z	⚙️  Creating wrangler.jsonc...
+2026-12-07T14:59:55.445Z	
+2026-12-07T14:59:56.705Z	(node:1086) [DEP0190] DeprecationWarning: Passing args to a child process with shell option true can lead to security vulnerabilities, as the arguments are not escaped, only concatenated.
+2026-12-07T14:59:56.705Z	(Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-07T14:59:57.011Z	WARN Failed to set up cache for your project.
+2026-12-07T14:59:57.012Z	After the migration completes, please manually setup cache in  wrangler.jsonc and open-next.config.ts files (for more details see: https://opennext.js.org/cloudflare/caching).
+2026-12-07T14:59:57.012Z	
+2026-12-07T14:59:57.013Z	⚙️  Creating open-next.config.ts...
+2026-12-07T14:59:57.013Z	
+2026-12-07T14:59:57.018Z	⚙️  Creating .dev.vars file...
+2026-12-07T14:59:57.018Z	
+2026-12-07T14:59:57.019Z	⚙️  Creating public/_headers file...
+2026-12-07T14:59:57.019Z	
+2026-12-07T14:59:57.019Z	⚙️  Updating package.json scripts...
+2026-12-07T14:59:57.019Z	
+2026-12-07T14:59:57.019Z	⚙️  Updating .gitignore file...
+2026-12-07T14:59:57.019Z	
+2026-12-07T14:59:57.019Z	⚙️  Updating Next.js config...
+2026-12-07T14:59:57.019Z	
+2026-12-07T14:59:57.019Z	⚙️  Checking for edge runtime usage...
+2026-12-07T14:59:57.019Z	
+2026-12-07T14:59:57.021Z	🎉 OpenNext Cloudflare adapter complete!
+2026-12-07T14:59:57.021Z	
+2026-12-07T14:59:57.021Z	Next steps:
+2026-12-07T14:59:57.021Z	- Run: "bun preview" to build and preview your Cloudflare application locally
+2026-12-07T14:59:57.021Z	- Run: "bun deploy" to deploy your application to Cloudflare Workers
+2026-12-07T14:59:57.021Z	- ⚠️  Setup cache, see https://opennext.js.org/cloudflare/caching for more details
+2026-12-07T14:59:57.021Z	
+2026-12-07T14:59:57.045Z	[build] Running: bunx opennextjs-cloudflare build
+2026-12-07T14:59:57.776Z	[build] 
+2026-12-07T14:59:57.777Z	[build] ┌─────────────────────────────┐
+2026-12-07T14:59:57.777Z	[build] │ OpenNext — Cloudflare build │
+2026-12-07T14:59:57.777Z	[build] └─────────────────────────────┘
+2026-12-07T14:59:57.777Z	[build] 
+2026-12-07T14:59:57.777Z	[build] 
+2026-12-07T14:59:58.646Z	[build] App directory: /opt/buildhome/repo
+2026-12-07T14:59:58.646Z	[build] 
+2026-12-07T14:59:58.647Z	[build] Next.js version : 15.5.20
+2026-12-07T14:59:58.647Z	[build] 
+2026-12-07T14:59:58.647Z	[build] @opennextjs/cloudflare version: 1.20.20
+2026-12-07T14:59:58.647Z	[build] @opennextjs/aws version: 4.2.2
+2026-12-07T14:59:58.647Z	[build] workerd compatibility_date: 2026-12-03
+2026-12-07T14:59:58.647Z	[build] 
+2026-12-07T14:59:58.648Z	[build] 
+2026-12-07T14:59:58.648Z	[build] ┌─────────────────────────────────┐
+2026-12-07T14:59:58.651Z	[build] │ OpenNext — Building Next.js app │
+2026-12-07T14:59:58.652Z	[build] └─────────────────────────────────┘
+2026-12-07T14:59:58.652Z	[build] 
+2026-12-07T14:59:58.652Z	[build] 
+2026-12-07T14:59:58.657Z	[build] $ next build
+2026-12-07T14:59:58.657Z	[build] 
+2026-12-07T15:00:00.366Z	[build] Using secrets defined in .dev.vars
+2026-12-07T15:00:00.366Z	[build] 
+2026-12-07T15:00:00.567Z	[build]    ▲ Next.js 15.5.20
+2026-12-07T15:00:00.567Z	[build] 
+2026-12-07T15:00:00.567Z	[build] 
+2026-12-07T15:00:00.756Z	[build]    Creating an optimized production build ...
+2026-12-07T15:00:00.756Z	[build] 
+2026-12-07T15:00:16.995Z	[build]  ✓ Compiled successfully in 16.1s
+2026-12-07T15:00:16.996Z	[build] 
+2026-12-07T15:00:17.003Z	[build]    Skipping linting
+2026-12-07T15:00:17.003Z	[build]    Checking validity of types ...
+2026-12-07T15:00:17.003Z	[build] 
+2026-12-07T15:00:21.230Z	[build]    Collecting page data ...
+2026-12-07T15:00:21.230Z	[build] 
+2026-12-07T15:00:23.373Z	[build]    Generating static pages (0/4) ...
+2026-12-07T15:00:23.373Z	[build] 
+2026-12-07T15:00:24.146Z	[build]    Generating static pages (1/4) 
+2026-12-07T15:00:24.147Z	[build] 
+2026-12-07T15:00:24.148Z	[build]    Generating static pages (2/4) 
+2026-12-07T15:00:24.148Z	[build] 
+2026-12-07T15:00:24.148Z	[build]    Generating static pages (3/4) 
+2026-12-07T15:00:24.149Z	[build]  ✓ Generating static pages (4/4)
+2026-12-07T15:00:24.149Z	[build] 
+2026-12-07T15:00:24.689Z	[build]    Finalizing page optimization ...
+2026-12-07T15:00:24.692Z	[build]    Collecting build traces ...
+2026-12-07T15:00:24.692Z	[build] 
+2026-12-07T15:00:39.747Z	[build] 
+2026-12-07T15:00:39.747Z	[build] 
+2026-12-07T15:00:39.748Z	[build] Route (app)                                 Size  First Load JS
+2026-12-07T15:00:39.748Z	[build] ┌ ○ /                                     322 kB         424 kB
+2026-12-07T15:00:39.748Z	[build] └ ○ /_not-found                            124 B         102 kB
+2026-12-07T15:00:39.749Z	[build] + First Load JS shared by all             102 kB
+2026-12-07T15:00:39.749Z	[build]   ├ chunks/255-73e2adf5711a5257.js       45.8 kB
+2026-12-07T15:00:39.749Z	[build]   ├ chunks/4bd1b696-1c88c00269cf164c.js  54.2 kB
+2026-12-07T15:00:39.749Z	[build]   └ other shared chunks (total)          2.06 kB
+2026-12-07T15:00:39.749Z	[build] 
+2026-12-07T15:00:39.749Z	[build] 
+2026-12-07T15:00:39.749Z	[build] 
+2026-12-07T15:00:39.749Z	[build] ○  (Static)  prerendered as static content
+2026-12-07T15:00:39.749Z	[build] 
+2026-12-07T15:00:39.750Z	[build] 
+2026-12-07T15:00:39.880Z	[build] 
+2026-12-07T15:00:39.881Z	[build] ┌──────────────────────────────┐
+2026-12-07T15:00:39.881Z	[build] │ OpenNext — Generating bundle │
+2026-12-07T15:00:39.881Z	[build] └──────────────────────────────┘
+2026-12-07T15:00:39.881Z	[build] 
+2026-12-07T15:00:39.881Z	[build] 
+2026-12-07T15:00:39.975Z	[build] Bundling middleware function...
+2026-12-07T15:00:39.976Z	[build] 
+2026-12-07T15:00:40.029Z	[build] Bundling static assets...
+2026-12-07T15:00:40.029Z	[build] 
+2026-12-07T15:00:40.034Z	[build] Bundling cache assets...
+2026-12-07T15:00:40.034Z	[build] 
+2026-12-07T15:00:40.039Z	[build] Building server function: default...
+2026-12-07T15:00:40.039Z	[build] 
+2026-12-07T15:00:46.732Z	[build] Applying code patches: 6.529s
+2026-12-07T15:00:46.732Z	[build] 
+2026-12-07T15:00:46.973Z	[build] # copyPackageTemplateFiles
+2026-12-07T15:00:46.975Z	[build] 
+2026-12-07T15:00:46.975Z	[build] ⚙️ Bundling the OpenNext server...
+2026-12-07T15:00:46.975Z	[build] 
+2026-12-07T15:00:46.975Z	[build] 
+2026-12-07T15:00:48.274Z	[build] ▲ [WARNING] This case clause will never be evaluated because it duplicates an earlier case clause [duplicate-case]
+2026-12-07T15:00:48.274Z	[build] 
+2026-12-07T15:00:48.275Z	[build]     .open-next/server-functions/default/.next/server/app/page.js:1:314915:
+2026-12-07T15:00:48.275Z	[build]       1 │ ...2:return em(a,2662,2671,!0,d);case 22:return ek(a,1,10999,ei,3,d...
+2026-12-07T15:00:48.275Z	[build]         ╵                                  ~~~~
+2026-12-07T15:00:48.275Z	[build] 
+2026-12-07T15:00:48.275Z	[build]   The earlier case clause is here:
+2026-12-07T15:00:48.275Z	[build] 
+2026-12-07T15:00:48.276Z	[build]     .open-next/server-functions/default/.next/server/app/page.js:1:314879:
+2026-12-07T15:00:48.276Z	[build]       1 │ ...1:return em(a,2790,2799,!0,d);case 22:return em(a,2662,2671,!0,d...
+2026-12-07T15:00:48.276Z	[build]         ╵                                  ~~~~
+2026-12-07T15:00:48.276Z	[build] 
+2026-12-07T15:00:48.276Z	[build] 
+2026-12-07T15:00:48.481Z	[build] Worker saved in `.open-next/worker.js` 🚀
+2026-12-07T15:00:48.483Z	[build] 
+2026-12-07T15:00:48.483Z	[build] 
+2026-12-07T15:00:48.483Z	[build] OpenNext build complete.
+2026-12-07T15:00:48.483Z	[build] 
+2026-12-07T15:00:49.280Z	OpenNext project detected, calling `opennextjs-cloudflare deploy`
+2026-12-07T15:00:50.951Z	
+2026-12-07T15:00:50.951Z	┌──────────────────────────────┐
+2026-12-07T15:00:50.951Z	│ OpenNext — Cloudflare deploy │
+2026-12-07T15:00:50.951Z	└──────────────────────────────┘
+2026-12-07T15:00:50.951Z	
+2026-12-07T15:00:51.768Z	Using secrets defined in .dev.vars
+2026-12-07T15:00:52.168Z	Incremental cache does not need populating
+2026-12-07T15:00:52.169Z	Tag cache does not need populating
+2026-12-07T15:00:53.153Z	
+2026-12-07T15:00:53.154Z	 ⛅️ wrangler 4.171.1
+2026-12-07T15:00:53.154Z	────────────────────
+2026-12-07T15:00:53.161Z	
+2026-12-07T15:00:53.161Z	Cloudflare collects anonymous telemetry about your usage of Wrangler. Learn more at https://github.com/cloudflare/workers-sdk/tree/main/packages/wrangler/telemetry.md
+2026-12-07T15:00:56.652Z	🌀 Building list of assets...
+2026-12-07T15:00:56.654Z	✨ Read 50 files from the assets directory /opt/buildhome/repo/.open-next/assets
+2026-12-07T15:00:56.682Z	🌀 Starting asset upload...
+2026-12-07T15:00:59.135Z	🌀 Found 40 new or modified static assets to upload. Proceeding with upload...
+2026-12-07T15:00:59.135Z	+ /BUILD_ID
+2026-12-07T15:00:59.135Z	+ /_next/static/chunks/pages/_error-022e4ac7bbb9914f.js
+2026-12-07T15:00:59.135Z	+ /_next/static/chunks/main-app-8755acdffd159a75.js
+2026-12-07T15:00:59.136Z	+ /_next/static/chunks/app/global-error-4baca5811f540bb1.js
+2026-12-07T15:00:59.136Z	+ /_next/static/media/6fe53d21e6e7ebd8-s.woff2
+2026-12-07T15:00:59.136Z	+ /_next/static/media/f911b923c6adde36-s.woff2
+2026-12-07T15:00:59.136Z	+ /_next/static/media/67957d42bae0796d-s.woff2
+2026-12-07T15:00:59.137Z	+ /_next/static/media/939c4f875ee75fbb-s.woff2
+2026-12-07T15:00:59.137Z	+ /_next/static/chunks/931.8f418dfbd7239db6.js
+2026-12-07T15:00:59.137Z	+ /_next/static/chunks/2f0b94e8-ea60580ce276fab2.js
+2026-12-07T15:00:59.137Z	+ /_next/static/css/d8023a87de67c7a6.css
+2026-12-07T15:00:59.137Z	+ /_next/static/chunks/app/page-7a0fc1c0bd9c1760.js
+2026-12-07T15:00:59.137Z	+ /_next/static/chunks/framework-e122d54cc32ca1eb.js
+2026-12-07T15:00:59.137Z	+ /_next/static/chunks/982-47d8573872ad3c30.js
+2026-12-07T15:00:59.138Z	+ /_next/static/tUab_dPAmhqjkvlhwVMrm/_ssgManifest.js
+2026-12-07T15:00:59.138Z	+ /_next/static/chunks/pages/_app-5addca2b3b969fde.js
+2026-12-07T15:00:59.138Z	+ /_next/static/media/layers.ef6db872.png
+2026-12-07T15:00:59.138Z	+ /_next/static/media/layers-2x.9859cd12.png
+2026-12-07T15:00:59.138Z	+ /_next/static/media/886030b0b59bc5a7-s.woff2
+2026-12-07T15:00:59.138Z	+ /_next/static/media/8ebc6e9dde468c4a-s.woff2
+2026-12-07T15:00:59.138Z	+ /_next/static/media/0aa834ed78bf6d07-s.woff2
+2026-12-07T15:00:59.139Z	+ /_next/static/media/9e7b0a821b9dfcb4-s.woff2
+2026-12-07T15:00:59.139Z	+ /_next/static/media/7b0b24f36b1a6d0b-s.p.woff2
+2026-12-07T15:00:59.139Z	+ /_next/static/chunks/199.92feebe3ff369fb4.js
+2026-12-07T15:00:59.139Z	+ /_next/static/chunks/polyfills-42372ed130431b0a.js
+2026-12-07T15:00:59.139Z	+ /_next/static/chunks/4bd1b696-1c88c00269cf164c.js
+2026-12-07T15:00:59.139Z	+ /_next/static/chunks/ad2866b8.635304a38afc0b68.js
+2026-12-07T15:00:59.139Z	+ /_next/static/chunks/app/_not-found/page-50d9e935daecbf24.js
+2026-12-07T15:00:59.139Z	+ /_next/static/tUab_dPAmhqjkvlhwVMrm/_buildManifest.js
+2026-12-07T15:00:59.139Z	+ /_next/static/chunks/app/layout-c563fd952cbdee40.js
+2026-12-07T15:00:59.139Z	+ /_next/static/media/marker-icon.d577052a.png
+2026-12-07T15:00:59.139Z	+ /_next/static/chunks/webpack-ac51e0168e056a44.js
+2026-12-07T15:00:59.139Z	+ /_next/static/chunks/app/not-found-96a94e9cb6ffbc56.js
+2026-12-07T15:00:59.139Z	+ /_next/static/media/98848575513c9742-s.woff2
+2026-12-07T15:00:59.139Z	+ /_next/static/media/636a5ac981f94f8b-s.p.woff2
+2026-12-07T15:00:59.139Z	+ /_next/static/media/bb3ef058b751a6ad-s.p.woff2
+2026-12-07T15:00:59.139Z	+ /_next/static/chunks/bc98253f.ddf5338f56d8f6f2.js
+2026-12-07T15:00:59.139Z	+ /_next/static/chunks/main-4099dc59e92e1429.js
+2026-12-07T15:00:59.139Z	+ /_next/static/chunks/255-73e2adf5711a5257.js
+2026-12-07T15:00:59.139Z	+ /_next/static/chunks/164f4fb6-91375d5a65762548.js
+2026-12-07T15:01:01.115Z	Uploaded 13 of 40 assets
+2026-12-07T15:01:01.748Z	Uploaded 27 of 40 assets
+2026-12-07T15:01:05.106Z	Uploaded 40 of 40 assets
+2026-12-07T15:01:05.106Z	✨ Success! Uploaded 40 files (5.97 sec)
+2026-12-07T15:01:05.106Z	
+2026-12-07T15:01:05.269Z	Total Upload: 6405.38 KiB / gzip: 1331.34 KiB
+2026-12-07T15:01:09.161Z	Your Worker has access to the following bindings:
+2026-12-07T15:01:09.161Z	Binding                                           Resource      
+2026-12-07T15:01:09.161Z	env.WORKER_SELF_REFERENCE (ai-studio-applet)      Worker        
+2026-12-07T15:01:09.161Z	env.IMAGES                                        Images        
+2026-12-07T15:01:09.161Z	env.ASSETS                                        Assets        
+2026-12-07T15:01:09.161Z	
+2026-12-07T15:01:09.164Z	
+2026-12-07T15:01:09.221Z	▲ [WARNING] This case clause will never be evaluated because it duplicates an earlier case clause [duplicate-case]
+2026-12-07T15:01:09.221Z	
+2026-12-07T15:01:09.221Z	    .open-next/server-functions/default/handler.mjs:253:238136:
+2026-12-07T15:01:09.221Z	      253 │ ...urn em(a10,2662,2671,!0,d10);case 22:return ek(a10,1,10999,ei,...
+2026-12-07T15:01:09.221Z	          ╵                                 ~~~~
+2026-12-07T15:01:09.221Z	
+2026-12-07T15:01:09.222Z	  The earlier case clause is here:
+2026-12-07T15:01:09.222Z	
+2026-12-07T15:01:09.222Z	    .open-next/server-functions/default/handler.mjs:253:238096:
+2026-12-07T15:01:09.222Z	      253 │ ...urn em(a10,2790,2799,!0,d10);case 22:return em(a10,2662,2671,!...
+2026-12-07T15:01:09.222Z	          ╵                                 ~~~~
+2026-12-07T15:01:09.222Z	
+2026-12-07T15:01:09.222Z	
+2026-12-07T15:01:09.222Z	✘ [ERROR] A request to the Cloudflare API (/accounts/b1b2bf0ef132f535bf71cdf05d56df87/workers/scripts/ecoarbor-studio/versions) failed.
+2026-12-07T15:01:09.222Z	
+2026-12-07T15:01:09.222Z	  Service binding 'WORKER_SELF_REFERENCE' references Worker 'ai-studio-applet' which was not found. Verify the Worker exists in your account and that the service name in your configuration is correct. [code: 10143]
+2026-12-07T15:01:09.222Z	  To learn more about this error, visit: https://developers.cloudflare.com/workers/configuration/bindings/about-service-bindings/
+2026-12-07T15:01:09.222Z	
+2026-12-07T15:01:09.222Z	  
+2026-12-07T15:01:09.222Z	  If you think this is a bug, please open an issue at: https://github.com/cloudflare/workers-sdk/issues/new/choose
+2026-12-07T15:01:09.222Z	
+2026-12-07T15:01:09.222Z	
+2026-12-07T15:01:09.222Z	🪵  Logs were written to "/opt/buildhome/.config/.wrangler/logs/wrangler-2026-12-07_15-00-53_142.log"
+2026-12-07T15:01:09.222Z	ERROR Wrangler deploy command failed:
+2026-12-07T15:01:09.222Z	▲ [WARNING] This case clause will never be evaluated because it duplicates an earlier case clause [duplicate-case]
+2026-12-07T15:01:09.223Z	
+2026-12-07T15:01:09.223Z	    .open-next/server-functions/default/handler.mjs:253:238136:
+2026-12-07T15:01:09.223Z	      253 │ ...urn em(a10,2662,2671,!0,d10);case 22:return ek(a10,1,10999,ei,...
+2026-12-07T15:01:09.223Z	          ╵                                 ~~~~
+2026-12-07T15:01:09.223Z	
+2026-12-07T15:01:09.223Z	  The earlier case clause is here:
+2026-12-07T15:01:09.223Z	
+2026-12-07T15:01:09.223Z	    .open-next/server-functions/default/handler.mjs:253:238096:
+2026-12-07T15:01:09.223Z	      253 │ ...urn em(a10,2790,2799,!0,d10);case 22:return em(a10,2662,2671,!...
+2026-12-07T15:01:09.223Z	          ╵                                 ~~~~
+2026-12-07T15:01:09.223Z	
+2026-12-07T15:01:09.224Z	
+2026-12-07T15:01:09.224Z	✘ [ERROR] A request to the Cloudflare API (/accounts/b1b2bf0ef132f535bf71cdf05d56df87/workers/scripts/ecoarbor-studio/versions) failed.
+2026-12-07T15:01:09.224Z	
+2026-12-07T15:01:09.224Z	  Service binding 'WORKER_SELF_REFERENCE' references Worker 'ai-studio-applet' which was not found. Verify the Worker exists in your account and that the service name in your configuration is correct. [code: 10143]
+2026-12-07T15:01:09.224Z	  To learn more about this error, visit: https://developers.cloudflare.com/workers/configuration/bindings/about-service-bindings/
+2026-12-07T15:01:09.224Z	
+2026-12-07T15:01:09.224Z	  
+2026-12-07T15:01:09.224Z	  If you think this is a bug, please open an issue at: https://github.com/cloudflare/workers-sdk/issues/new/choose
+2026-12-07T15:01:09.224Z	
+2026-12-07T15:01:09.224Z	
+2026-12-07T15:01:09.224Z	🪵  Logs were written to "/opt/buildhome/.config/.wrangler/logs/wrangler-2026-12-07_15-00-53_142.log"
+2026-12-07T15:01:09.224Z	
+2026-12-07T15:01:09.298Z	
+2026-12-07T15:01:09.349Z	✘ [ERROR] 
+2026-12-07T15:01:09.349Z	
+2026-12-07T15:01:09.350Z	
+2026-12-07T15:01:09.350Z	If you think this is a bug then please create an issue at https://github.com/cloudflare/workers-sdk/issues/new/choose
+2026-12-07T15:01:09.366Z	🪵  Logs were written to "/opt/buildhome/.config/.wrangler/logs/wrangler-2026-12-07_14-59-39_042.log"
+2026-12-07T15:01:09.490Z	Failed: error occurred while running deploy command
